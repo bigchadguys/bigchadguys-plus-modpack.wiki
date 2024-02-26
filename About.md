@@ -1,0 +1,1 @@
+The BigChadGuys+ modpack was created by [Joe](https://www.curseforge.com/members/jflec/projects) (jflec). The pack is named after Joe’s friend “BigChadGuy”, for whom the first version of modpack (now named “BigChadGuys and the Holy Grail”) was originally made.
