@@ -1,5 +1,5 @@
-### What version of Java is needed for BigChadGuys+?
-BigChadGuys+ runs on Minecraft 1.20.1, which requires Java 17 or newer. We recommend using Java 17.0.1 on macOS, as newer versions may cause stuttering.
+### What version of Java is needed for BigChadGuys Plus?
+BigChadGuys Plus runs on Minecraft 1.20.1, which requires Java 17 or newer. We recommend using Java 17.0.1 on macOS, as newer versions may cause stuttering.
 
 - Windows (64-bit): [Download Java 18](https://adoptium.net/temurin/releases/?os=windows&arch=x64&package=jdk&version=18) (click “.msi”)
 - macOS (Intel chip): [Download Java 17.0.1](https://www.azul.com/core-post-download/?endpoint=zulu&uuid=52d93bf0-ce74-43cf-9af4-df3983cab424)
