@@ -7,7 +7,7 @@ BigChadGuys Plus is a cozy, relaxing modpack with a strong focus on building, ba
 BigChadGuys and the Holy Grail is a more intense experience, with an in-depth questing/progression system, tons of bosses to fight, dungeons to explore, and rewards to be had in this RPG-focused rogue-like adventure and exploration-based modpack.
 
 ### Playing with friends?
-BigChadGuys Plus has a built-in “World Sharing” mod called [“e4mc”](https://modrinth.com/mod/e4mc) (previously [“Luna”](https://www.curseforge.com/minecraft/mc-mods/luna)), which allows you to use the built-in “Open to LAN” feature to host your world from your PC. e4mc routes your Minecraft network traffic through its own servers so that players from outside your local internet network can connect to your game.
+BigChadGuys Plus has a built-in “World Sharing” mod called [“e4mc”](https://modrinth.com/mod/e4mc), which allows you to use the built-in “Open to LAN” feature to host your world from your PC. e4mc routes your Minecraft network traffic through its own servers so that players from outside your local internet network can connect to your game.
 
 To host your game through World Sharing, first load into your Singleplayer game. When loaded into your world, hit Escape, and then click “Open to LAN” or “Start Co-op”. After clicking Confirm, you will be given a public URL in chat alongside a port. Click the URL (it may look something like “diamond-furnace.e4mc.link”) to copy it, then send this URL to your friends to join normally as if it were a multiplayer server.
 
