@@ -26,7 +26,7 @@ This depends on what launcher you’re using.
 - Prism Launcher: Right-click your Instance and click Edit. Click the CurseForge tab on the left and then click Update Pack.
 - CurseForge Launcher (not recommended)
 
-Please note that you may run into issues with the pack if you try to update your CurseForge instance. This is due to the way CurseForge updates packs in their launcher; we have no control over this. If you run into issues after updating through the CurseForge Launcher, please try switching to one of our [recommended launchers](https://docs.google.com/document/d/1xHwApUlq-ziF559q66bQO6697V_VmU5_jOhdJiiwt1o/edit#heading=h.7lp8nis30c4d) instead.
+Please note that you may run into issues with the pack if you try to update your CurseForge instance. This is due to the way CurseForge updates packs in their launcher; we have no control over this. If you run into issues after updating through the CurseForge Launcher, please try switching to one of our [recommended launchers](https://github.com/jflec/bcgplus/wiki/FAQ#which-launcher-should-i-use) instead.
 
 Please note that updating to a new version will most likely reset your configs back to their default state. We recommend backing up your JourneyMap settings and Emotes folder for this reason to restore them after updating is complete.
 
